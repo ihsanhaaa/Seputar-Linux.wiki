@@ -8,6 +8,8 @@
 
 `pip3 install wheel`
 
+`apt-get install python3-pyaudio`
+
 `pip3 install SpeechRecognition`
 
 `pip3 install gTTS`
