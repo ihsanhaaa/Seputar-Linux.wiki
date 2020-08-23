@@ -6,6 +6,8 @@
 
 `pip3 -V` (cek versi pip3)
 
+`pip3 install wheel`
+
 `pip3 install SpeechRecognition`
 
 `pip3 install gTTS`
