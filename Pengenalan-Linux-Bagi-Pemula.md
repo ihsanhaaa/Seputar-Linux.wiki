@@ -31,7 +31,7 @@
 
 ![crop_J172049Y](https://user-images.githubusercontent.com/64933556/92134616-f0dd5000-ee33-11ea-8fa9-1d040c6c42e6.jpg)
 
- Gambar: Linus Torvalds
+ Gambar 1: Linus Torvalds
 
 > Linux dulunya adalah proyek hobi yang dikerjakan oleh Linus Torvalds yang
 > memperoleh inspirasi dari Minix. Minix adalah sistem UNIX kecil yang
@@ -49,7 +49,7 @@
 > indah dan fleksible daripada Microsoft Windows.
 
 ### 3. Logo Linux
-> Linux menggunakan logo gambar pinguin. Ada cerita menarik yang
+> Linux menggunakan logo gambar pinguin (Gambar 2). Ada cerita menarik yang
 > menyebabkan Linus menggunakan penguin sebagai logo dari sistem operasi
 > Linux. Saat itu Linus sedang berjalan jalan bersama Andrew Tridgell di sebuah
 > taman. Tiba tiba Linus dipatok pinguin, dan semenjak itu dia mengalami
@@ -65,7 +65,7 @@
 
 ![220px-Tux](https://user-images.githubusercontent.com/64933556/92136156-e459f700-ee35-11ea-94ce-0f558da33e50.png)
 
-Gambar: Logo Linux (TUX)
+Gambar 2: Logo Linux (TUX)
 
 > Next: Instalasi Linux (Coming soon)...
 
