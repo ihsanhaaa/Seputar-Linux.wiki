@@ -1,0 +1,1 @@
+[Cek disini](https://wiki.documentfoundation.org/Documentation/Install/Linux#First_time_installing_LibreOffice_on_GNU.2FLinux.3F)
