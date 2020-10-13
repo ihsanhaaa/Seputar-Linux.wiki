@@ -20,6 +20,6 @@ flashdisknya di unmount terlebih dahulu
 
 4. Membuat usb image di terminal
 
-dd if=/dev/sdb of=usb.img
+`dd if=/dev/sdb of=usb.img`
 
 
