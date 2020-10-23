@@ -11,3 +11,6 @@ Terakhir, install dependensi yang mungkin belum terpasang.
     sudo apt-get install -f
 
 Dan selesai..., silahkan di cek apliaksinya
+
+
+Sumber: https://www.linuxsec.org/2020/01/install-google-chrome-di-kali-linux.html
