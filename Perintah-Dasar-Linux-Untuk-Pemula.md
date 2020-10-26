@@ -38,5 +38,12 @@ nano & vi adalah text editor yang terinstall di perintah dasar Linux. Nanto adal
 ### sudo
 sudo adalah perintah yang umum digunakan pada Linux. Sudo berasal dari “SuperUserDo”. Perintah ini dapat digunakan jika suatu operasi membutuhkan hak akses root untuk digunakan, atau jika akses administratif membutuhkan akses. Sebagai contoh, dengan menggunakan perintah “sudo su”, kita dapat mulai memproses dengan otoritas admin pada sistem.
 
+### ifconfig
+Ifconfig merupakan program yang cukup bermanfaat di Linux. Kebanyakan pengguna menggunakan program ini untuk melihat alamat ip. Namun, tidak banyak yang tahu bahwa ifconfig mempunyai banyak variasi penggunaan tidak hanya melihat alamat ip saja. Anda bisa mengkonfigurasi, manajemen jaringan, dan menjalankan query untuk mengganti parameter jaringan.
 
-Sumber: https://www.dewaweb.com/blog/perintah-dasar-linux/
+
+Sumber: 
+
+https://www.dewaweb.com/blog/perintah-dasar-linux/
+
+https://www.niagahoster.co.id/blog/perintah-penting-ifconfig/
