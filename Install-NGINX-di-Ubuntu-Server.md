@@ -19,3 +19,43 @@
 
 
 > Sumber: http://onnocenter.or.id/wiki/index.php/Nginx:_Instalasi
+
+
+
+
+- etc/init.d/nginx restart > untuk merestart ulang server nginx
+
+- cd etc/nginx/sites-available/
+
+- ls > nanti maka akan muncul nama file default yang berfungsi sebagai route
+
+- nano default > untuk mengubah konfigurasi, ubah pada baris yang bertuliskan root /var/www/nama folder yang diinginkan
+
+- lalu buat folder baru, sesuai dengan nama folder yang kita tulis tadi pada route, gunakan perintah mkdir /var/www/web
+
+- lalu masuk ke folder baru tadi, cd /var/www/web/
+
+- lalu buat file baru, ketikkan nano index.html (bebas mau apa isi webnya)
+
+- lalu install php5, sudo apt-get install php5
+
+- ketikkan nano index.php, ketikkan bebas
+
+- lalu restrat server nginx nya, ketikkan etc/init.d/nginx restart
+
+- dan taraa, sekarang sudah jalan servernya, sekian terima kasih.
+
+
+part 2
+
+- service nginx start > menjalankan server nginx
+
+- service nginx stop > memberhentikan server nginx
+
+- service nginx restart > restart
+
+- service nginx status > untuk melihat status server nginx
+
+- nginx -t > verifikasi konfigurasi 
+
+
