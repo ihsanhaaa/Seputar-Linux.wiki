@@ -1,0 +1,34 @@
+`sudo apt install -y gcc libpcre3-dev zlib1g-dev libluajit-5.1-dev libpcap-dev openssl libssl-dev libnghttp2-dev libdumbnet-dev bison flex libdnet autoconf libtool`
+
+`mkdir ~/snort_src && cd ~/snort_src`
+
+`wget https://www.snort.org/downloads/snort/daq-2.0.7.tar.gz`
+
+`tar -xvzf daq-2.0.7.tar.gz`
+`cd daq-2.0.7`
+
+`autoreconf -f -i`
+
+`./configure && make && sudo make install`
+
+
+***
+
+
+`cd ~/snort_src`
+
+`wget https://www.snort.org/downloads/snort/snort-2.9.16.tar.gz`
+
+`tar -xvzf snort-2.9.16.tar.gz`
+`cd snort-2.9.16`
+
+`./configure --enable-sourcefire && make && sudo make install`
+
+
+
+***
+
+
+`sudo snort –A console –i wlan0 –u snort –g snort –c /etc/snort/snort.conf`
+
+Sumber: https://upcloud.com/community/tutorials/installing-snort-on-debian/
