@@ -4,6 +4,8 @@ aktifkan mode pengembang di setting
 
 aktifkan debugging USB
 
+Download ADB dan FAST BOOT di https://github.com/ihsanhaaa/Seputar-Linux/wiki/Cara-Install-ADB-dan-Fastboot-di-Ubuntu-Linux
+
 Syntax / Perintah dalam Command Prompt :
 
 `adb devices`
