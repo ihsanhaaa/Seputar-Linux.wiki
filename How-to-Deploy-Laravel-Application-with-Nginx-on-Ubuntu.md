@@ -1,0 +1,1 @@
+sumber: https://techvblogs.com/blog/deploy-laravel-project-nginx-ubuntu
