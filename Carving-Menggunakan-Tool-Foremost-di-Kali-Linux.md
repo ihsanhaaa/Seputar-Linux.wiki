@@ -6,6 +6,8 @@ pada kasus ini saya menggunakan SO kali linux dan menggunakan tools foremost unt
 
 * untuk melihat options yang ada pada tool foremost, ketikkan perintah `foremost -h`
 
+dd if =/dev/urandom of =/dev/null bs = 100M count = 5 (https://kalitut.com/dd-command/)
+
 * selanjutnya untuk melakukan ekstraksi/carving pada sebuah file, ketikkan perintah `foremost -t all fat_fs.dd -v -o /home/ariandy/ekstrak`
 
 ![gambar 1](https://user-images.githubusercontent.com/64933556/125166407-ae0fa580-e1c5-11eb-8f7a-57b4132d2aa4.png)
