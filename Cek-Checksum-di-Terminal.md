@@ -1,0 +1,1 @@
+sha256sum foto1.jpg
